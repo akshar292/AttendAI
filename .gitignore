@@ -1,0 +1,7 @@
+﻿__pycache__/
+.env
+Student/
+*.pkl
+*.pt
+attendance.xlsx
+student_registration.xlsx
